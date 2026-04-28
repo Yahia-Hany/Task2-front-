@@ -1,0 +1,191 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* GENERAL */
+
+body{
+background:#efb7c5;
+font-family:"Times New Roman", serif;
+}
+
+/* =======================
+   LOGIN PAGE
+======================= */
+
+.login-box{
+width:720px;
+margin:75px auto;
+}
+
+.login-box fieldset{
+border:2px solid gray;
+padding:25px 20px;
+height:330px;
+}
+
+.login-box legend{
+font-size:48px;
+color:red;
+padding:0 10px;
+font-family:cursive;
+}
+
+.login-box label{
+font-size:28px;
+display:inline-block;
+width:280px;
+margin-bottom:8px;
+vertical-align:top;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"]{
+width:350px;
+height:38px;
+font-size:22px;
+padding-left:10px;
+margin-bottom:8px;
+}
+
+.login-box select{
+width:215px;
+height:40px;
+font-size:24px;
+}
+
+.login-box optgroup{
+font-style:italic;
+font-weight:bold;
+}
+
+.login-box .remember{
+margin-top:10px;
+margin-left:15px;
+font-size:28px;
+}
+
+.login-box .remember span{
+margin-left:12px;
+}
+
+.login-box .btn{
+margin-top:35px;
+width:130px;
+height:40px;
+font-size:22px;
+}
+
+/* =======================
+   REGISTER PAGE
+======================= */
+
+.main-box{
+width:480px;
+margin:45px auto;
+background:#efb7c5;
+padding:12px;
+border-right:12px solid #990000;
+border-bottom:12px solid #990000;
+box-shadow:-10px 10px 0 #d89ba8;
+}
+
+.main-box .row{
+display:flex;
+margin-bottom:12px;
+}
+
+.main-box .left,
+.main-box .right{
+border:1px solid #9b4a4a;
+min-height:32px;
+padding:6px;
+font-size:20px;
+}
+
+.main-box .left{
+width:230px;
+}
+
+.main-box .right{
+width:285px;
+margin-left:12px;
+}
+
+.main-box .right input[type="text"],
+.main-box .right input[type="password"]{
+width:100%;
+height:28px;
+border:none;
+font-size:20px;
+}
+
+.main-box .big .left{
+height:70px;
+line-height:55px;
+}
+
+.main-box .gender-box{
+height:70px;
+display:flex;
+flex-direction:column;
+justify-content:space-around;
+}
+
+.main-box .center{
+text-align:center;
+}
+
+.main-box .bold{
+font-weight:bold;
+font-size:24px;
+}
+
+.main-box .birth{
+display:flex;
+align-items:center;
+gap:6px;
+flex-wrap:nowrap;
+}
+
+.main-box .birth select{
+width:190px;
+height:30px;
+font-size:18px;
+}
+
+.main-box .small{
+width:45px !important;
+height:30px !important;
+font-size:18px !important;
+padding-left:5px;
+}
+
+.main-box .year{
+width:60px !important;
+}
+
+.main-box .title{
+border:1px solid #9b4a4a;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+text-decoration:underline;
+padding:5px;
+margin-bottom:12px;
+}
+
+.main-box .submit-box{
+border:1px solid #9b4a4a;
+text-align:center;
+padding:6px;
+margin-top:8px;
+}
+
+.main-box .submit-box input{
+width:75px;
+height:30px;
+font-size:18px;
+}
